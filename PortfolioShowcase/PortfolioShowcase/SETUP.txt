@@ -1,10 +1,1 @@
-SETUP IN ANDROID STUDIO
-1. Create a Navigation Drawer Activity project named PortfolioShowcase, package com.example.portfolioshowcase, language Java, minimum SDK 23. This supplies the required template and Gradle wrapper.
-2. Close the project. In File Explorer, delete the template app/src/main folder, then copy the supplied app/src/main folder into its place. Replace the template root build.gradle, settings.gradle, gradle.properties and app/build.gradle with the supplied files. Remove any competing build.gradle.kts or settings.gradle.kts files. Keep the template gradlew, gradlew.bat and gradle/wrapper folder. Set gradle/wrapper/gradle-wrapper.properties distributionUrl to https\://services.gradle.org/distributions/gradle-8.9-bin.zip .
-3. Reopen the project, select JDK 17 for Gradle, install Android SDK 35 if prompted, and sync. Run on an emulator or device.
-4. Required custom font: download a licensed TTF such as Lato from https://fonts.google.com/specimen/Lato . Create app/src/main/res/font and save the regular font as portfolio_font.ttf. In fragment_home.xml add android:fontFamily="@font/portfolio_font" to the title TextView. Add the font source and license to your credits and repository. Font not bundled.
-5. Check biography and name. Mad Libs and Sci-Fi logic are new examples, not refactors of old projects. Ask your teacher if acceptable.
-6. Test all drawer items and Credits. Test empty inputs, short names, invalid guesses, ten wrong guesses, a correct guess, automatic reset, and high score after reopening. Score is per round, not cumulative. Leaving the game fragment starts a fresh game when you return.
-7. Record all four screens and Credits, replace the README demo placeholder, create a public GitHub repo and push the entire project (including Gradle wrapper). Submit the repo URL.
 
-This project was checked for XML syntax, but not compiled or run in an Android emulator here.
